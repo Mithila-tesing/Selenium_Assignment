@@ -71,7 +71,7 @@ node enable_textfield.js
 
 ## Test Execution Screenshot
 
-![Both Selenium Tests Passed](./screenshots/test-passed.png)
+![Both Selenium Tests Passed](./Screenshots/test-passed.png)
 
 ## Author
 Mithila
