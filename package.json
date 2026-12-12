@@ -1,0 +1,20 @@
+{
+  "name": "test_selenium",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:remove": "node dynamicControls.js",
+    "test:enable": "node enableTextField.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.55.0"
+  },
+  "keywords": []
+
+}
+
